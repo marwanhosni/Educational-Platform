@@ -5,6 +5,7 @@
 		<Nullable>enable</Nullable>
 		<ImplicitUsings>enable</ImplicitUsings>
 		<RootNamespace>Educational_Platform</RootNamespace>
+		<NoWarn>$(NoWarn);NU1903;NU1902;NU1904</NoWarn>
 	</PropertyGroup>
 
 	<ItemGroup>

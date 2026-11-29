@@ -1,13 +1,13 @@
-﻿
+
 Microsoft Visual Studio Solution File, Format Version 12.00
 # Visual Studio Version 17
 VisualStudioVersion = 17.12.35521.163 d17.12
 MinimumVisualStudioVersion = 10.0.40219.1
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Educational-Platform", "Educational-Platform.csproj", "{E2EA2A0A-2BD8-485E-B708-CC80345A527E}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Educational-Platform", "Educational-Platform\Educational-Platform.csproj", "{E2EA2A0A-2BD8-485E-B708-CC80345A527E}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Educational Platform.Core", "..\Educational Platform.Core\Educational Platform.Core.csproj", "{D5413569-5982-48BF-88D5-C94464AFE9AB}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Educational Platform.Core", "Educational Platform.Core\Educational Platform.Core.csproj", "{D5413569-5982-48BF-88D5-C94464AFE9AB}"
 EndProject
-Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Educational Platform.Repository", "..\Educational Platform.Repository\Educational Platform.Repository.csproj", "{9C62248C-7A98-43A1-87AD-B6369E08E9BB}"
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Educational Platform.Repository", "Educational Platform.Repository\Educational Platform.Repository.csproj", "{9C62248C-7A98-43A1-87AD-B6369E08E9BB}"
 EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
